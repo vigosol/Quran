@@ -37,7 +37,7 @@ export default function Services() {
                     <p className="text-[var(--Neutral-80,#616161)] font-inter text-[20px] not-italic font-normal leading-[160%] tracking-[-0.4px] max-w-[800px]">
                         We are dedicated to making Quran learning easy, flexible, and accessible for everyone worldwide.
                         Our team of certified teachers focuses on proper Tajweed, Tafseer, and memorization, tailored to
-                        each student's pace and age.
+                        each students pace and age.
                     </p>
                 </div>
                 <div className="justify-items-center md:justify-items-center grid grid-cols-1 pt-16 md:grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-8 max-w-[1440px] mx-auto px-38">
